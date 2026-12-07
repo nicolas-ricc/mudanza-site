@@ -1,0 +1,6 @@
+
+# Alchemy (alchemy.run.ts)
+.alchemy/
+node_modules/
+.site/
+.cache/
